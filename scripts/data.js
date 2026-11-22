@@ -199,6 +199,14 @@ const LAB_DATA = {
       description: "My research focuses on vision-language models, with an emphasis on visual reasoning, spatial understanding, and planning. I explore how these models interpret visual information to solve complex tasks and generalize to new scenarios.",
       linkedin: "https://www.linkedin.com/in/ella-bar-yaacov-539704229/", // optional
     },
+    {
+      "name": "Eleyah Melamed",
+      "degree": "M.Sc.",
+      "advisor": "Ariel Shamir",
+      "image": "images/people/eleyah_melamed.jpeg",
+      "description": "My research focuses on using vision-language models and generative AI to interactively transform videos into other visual mediums.",
+      "linkedin": "https://www.linkedin.com/in/eleyah-melamed-288278208/"
+    },
   ],
   // Alumni
   alumni: [
