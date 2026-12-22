@@ -345,6 +345,11 @@ const LAB_DATA = {
   // News items
   news: [
     {
+      title: '"SoftCache" has been accepted to ICLR 2027! &#9889; &#9193;',
+      date: "22-12-2026",
+      content: [],
+    },
+    {
       title: '\u26CF\uFE0F "MINER" is heading to WACV 2027! Mining hard examples and pushing the boundaries of person re-identification.',
       date: "31-10-2026",
       content: [],
