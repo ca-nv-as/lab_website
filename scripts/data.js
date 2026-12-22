@@ -398,6 +398,19 @@ const LAB_DATA = {
   // Publications
   publications: [
     {
+      title: "SoftCache: Adaptive Step Size Caching for Diffusion Transformers",
+      authors: ["Shimon Malnick", "Nadav Orenstein", "Ohad Fried", "Shai Avidan"],
+      conference: "ICLR",
+      date: "26-04-2027", // format: DD-MM-YYYY
+      image_link: "https://www.malnick.net/assets/img/publication_preview/softcache/teaser.svg",
+      paper_link: "https://arxiv.org/abs/2610.22369",
+      project_link: "https://www.malnick.net/softcache/",
+      github_link: "https://github.com/ShimonMalnick/softcache",
+      abstract: [
+        "Diffusion and flow models generate a sample over iterative steps, each a full pass through a large network, and that pass dominates generation cost. Training-free caching accelerates them by reusing activations from recent evaluations instead of recomputing them. Dynamic caching methods decide when to refresh by accumulating a cheap probe of the network input into a staleness signal and spending a fresh evaluation once it crosses a threshold. They perform hard caching: the signal is a binary switch between refresh and reuse, and every step, fresh or cached, advances by the prescribed step size. We observe that the signal carries much more than this switch. How far it sits below the threshold, its headroom, predicts the error induced by reuse. We propose SoftCache, which performs soft caching: instead of a binary switch, the headroom sets how far each cached step goes. Where the headroom is large, the sampler jumps past several scheduled nodes, and as a refresh nears, its steps shrink back toward the original step. These adaptive jumps may land between the scheduled nodes, taking the sampler off its fixed grid. SoftCache requires no training and adds no per-backbone settings: on FLUX for images and on HunyuanVideo and Wan2.1 for video, at speedups from 3.5× to 6.9×, it is ahead of every baseline on all four fidelity metrics.",
+      ],
+    },
+    {
     title: "MINER: Modeling Inter- and Intra-Person Variance for Reidentification",
     authors: ["Oron Nir", "Eliyahu Strugo", "Ariel Shamir"],
     conference: "WACV", // e.g., "CVPR", "SIGGRAPH"
